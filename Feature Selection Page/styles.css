@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: flex-start;
+    height:100vh;
+}
+.feature-card-container{
+    max-width: 800px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap:20px;   
+}
+.feature-card{
+    position: relative;
+    text-align: center;
+    min-width: 300px;
+    padding:20px;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+}
+input[type="checkbox"]{
+    appearance: none;
+    display: block;
+    border: 2px solid #ccc;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type="checkbox"]:checked{
+    background-color: #f1be32;
+    border: #f1be32
+}
+input[type="checkbox"]:checked::before{
+    content:"✔";
+    color:white;
+    text-align: center;
+    display:block;
+    font-size: 20px;
+    
+}
+
+.feature-card:hover{
+    border:1px solid #f1be32;
+    box-shadow: 3px 3px 3px #f1be32;
+
+}
